@@ -124,7 +124,7 @@ export function ClosetProvider({ children }: { children: React.ReactNode }) {
         <header className="sticky top-0 z-20 border-b border-border/80 bg-background/80 backdrop-blur-md">
           <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
             <Link href="/" className="font-heading text-2xl tracking-tight text-foreground">
-              Daylook
+              Clothesline
             </Link>
             <nav className="hidden items-center gap-1 md:flex">
               {NAV.map((item) => {
@@ -148,7 +148,7 @@ export function ClosetProvider({ children }: { children: React.ReactNode }) {
         </header>
         {status === "ready" && simulated ? (
           <p className="border-b border-border bg-card/70 px-5 py-2 text-center text-sm text-muted-foreground">
-            Previewing as a sample account. After you publish and open Daylook signed in, this closet is yours.
+            Previewing as a sample account. After you publish and open Clothesline signed in, this closet is yours.
           </p>
         ) : null}
         <main className="mx-auto w-full max-w-6xl flex-1 px-5 pt-8 pb-28 md:pb-16">
@@ -190,7 +190,7 @@ function ErrorState({ onRetry }: { onRetry: () => void }) {
   return (
     <div className="mx-auto max-w-md rounded-[28px] bg-card px-6 py-10 text-center shadow-sm">
       <h1 className="font-heading text-3xl">The closet did not open</h1>
-      <p className="mt-3 text-muted-foreground">Daylook could not load your account. Nothing was changed.</p>
+      <p className="mt-3 text-muted-foreground">Clothesline could not load your account. Nothing was changed.</p>
       <Button className="mt-6 h-11 rounded-full px-5" onClick={onRetry}>
         Try again
       </Button>
@@ -203,7 +203,7 @@ function SignedOut() {
     <div className="mx-auto max-w-md rounded-[28px] bg-card px-6 py-10 text-center shadow-sm">
       <h1 className="font-heading text-3xl">Sign in to keep a closet</h1>
       <p className="mt-3 text-muted-foreground">
-        Daylook remembers a color and saved looks for each signed-in person. Open it while you are signed in.
+        Clothesline remembers a color and saved looks for each signed-in person. Open it while you are signed in.
       </p>
     </div>
   );

@@ -16,7 +16,7 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Daylook",
+  title: "Clothesline",
   description: "A daily outfit suggestion for work, school, and everyday.",
 };
 

@@ -6,7 +6,7 @@ import { ownerKey, requireViewer } from "@/lib/viewer";
 export async function POST(request: Request) {
   const identity = await requireViewer(request);
   if (identity instanceof Response) return identity;
-  if (!sameOrigin(request)) return fail(403, "Save a look from the Daylook page.");
+  if (!sameOrigin(request)) return fail(403, "Save a look from the Clothesline page.");
 
   let body: unknown;
   try {

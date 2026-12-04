@@ -1,6 +1,6 @@
-# Daylook
+# Clothesline
 
-A small outfit app. Pick work, school, or everyday, and Daylook suggests a look for that day, plus a few similar ones. Save the looks you want to keep, and choose a color in Settings. The accent follows through the page and stays with your account.
+A small outfit app. Pick work, school, or everyday, and Clothesline suggests a look for that day, plus a few similar ones. Save the looks you want to keep, and choose a color in Settings. The accent follows through the page and stays with your account.
 
 The screen is React. The suggestions and the closet are Node.js route handlers. Each signed-in person has their own saved looks and color. There is no separate sign-in page: a published private or team app already knows who is viewing.
 

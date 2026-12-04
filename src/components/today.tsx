@@ -79,7 +79,7 @@ export function Today() {
         {name ? `Hello, ${name}.` : "Hello."}
       </h1>
       <p className="mt-3 max-w-xl text-base text-muted-foreground">
-        Pick the kind of day. Daylook suggests one outfit, and a few that feel close to it.
+        Pick the kind of day. Clothesline suggests one outfit, and a few that feel close to it.
       </p>
 
       <div className="mt-8 grid gap-3 sm:grid-cols-3">
